@@ -1,0 +1,18 @@
+{
+  "name": "contactkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Генератор статической контактной страницы и vCard из config.json без зависимостей и CDN.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/generate.js --config config.json --out site",
+    "demo": "npm run build",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check src/generate.js && node --check src/lib/*.js && node --check tests/*.js",
+    "verify": "npm run check && npm test && npm run build"
+  }
+}

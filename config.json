@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "lang": "ru",
+    "title": "Мастерская «Форма» — контакты",
+    "description": "Реставрация и обивка мебели в Москве. Телефон, WhatsApp, Telegram, ВКонтакте, адрес, часы приёма и визитка для скачивания.",
+    "siteUrl": "https://forma.example/",
+    "footerNote": "Москва · реставрация с 2017 года"
+  },
+  "business": {
+    "name": "Мастерская «Форма»",
+    "city": "Москва",
+    "founded": "2017",
+    "monogram": "Ф",
+    "tagline": "Реставрация и обивка мебели",
+    "description": "Возвращаем форму любимым вещам: реставрируем дерево, перетягиваем мягкую мебель, подбираем ткань и фурнитуру. Работаем с предметами, которым дороги."
+  },
+  "contact": {
+    "phone": "+7 495 120-38-46",
+    "phoneNote": "Пн–Пт, 10:00–20:00",
+    "whatsapp": "+7 916 240-18-73",
+    "whatsappNote": "Фото и замеры",
+    "telegram": "@forma_workshop",
+    "telegramNote": "Быстрые вопросы",
+    "vk": "forma.workshop",
+    "vkNote": "Процесс и работы",
+    "email": "hello@forma.example",
+    "emailNote": "Для смет и документов",
+    "address": "Москва, Нижняя Сыромятническая ул., 10, стр. 2, вход со двора",
+    "mapUrl": "https://yandex.ru/maps/?text=Москва, Нижняя Сыромятническая улица, 10, стр. 2",
+    "mapLabel": "Открыть в Яндекс Картах"
+  },
+  "hours": {
+    "title": "Часы приёма",
+    "entries": [
+      {
+        "days": "Пн–Пт",
+        "time": "10:00–20:00"
+      },
+      {
+        "days": "Сб",
+        "time": "11:00–17:00"
+      },
+      {
+        "days": "Вс",
+        "time": "по записи"
+      }
+    ],
+    "note": "Приём по предварительной записи — так мастер точно будет на месте."
+  },
+  "actions": {
+    "call": true,
+    "whatsapp": true,
+    "telegram": true,
+    "vk": true,
+    "email": true,
+    "copy": true,
+    "vcard": true
+  },
+  "theme": {
+    "accent": "#9c3f28",
+    "ink": "#241f1a",
+    "paper": "#e9e1d2",
+    "surface": "#fbf7ef"
+  },
+  "vcard": {
+    "firstName": "Анна",
+    "lastName": "Ковалёва",
+    "organization": "Мастерская «Форма»",
+    "title": "Основатель, реставратор",
+    "fileName": "forma.vcf"
+  }
+}

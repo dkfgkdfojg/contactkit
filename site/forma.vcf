@@ -1,0 +1,17 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//ContactKit//Contact page//RU
+N:Ковалёва;Анна;;;
+FN:Анна Ковалёва
+ORG:Мастерская «Форма»
+TITLE:Основатель\, реставратор
+TEL;TYPE=WORK,VOICE:+74951203846
+TEL;TYPE=CELL:+79162401873
+EMAIL;TYPE=WORK,INTERNET:hello@forma.example
+URL:https://forma.example/
+ADR;TYPE=WORK:;;Москва\, Нижняя Сыромятническая 
+ ул.\, 10\, стр. 2\, вход со двора;;;;
+NOTE:Пн–Пт: 10:00–20:00\; Сб: 11:00–17:00\; Вс: по запи
+ си\; Приём по предварительной записи — т
+ ак мастер точно будет на месте.
+END:VCARD
